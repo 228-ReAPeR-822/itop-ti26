@@ -31,7 +31,7 @@ docker compose ps
 ```
 
 4. Первичная настройка:
-- Открыть `https://helpdesk.local` и пройти мастер установки (хост БД: `db`, логин/пароль/база из `.env`, URL приложения: `https://helpdesk.local`).
+- Открыть `https://itop.helpdesk.local` и пройти мастер установки (хост БД: `db`, логин/пароль/база из `.env`, URL приложения: `https://itop.helpdesk.local`).
 - После завершения установки заблокировать конфиг на запись:
 ```bash
 docker exec itop-app chmod 444 /var/www/html/conf/production/config-itop.php
@@ -39,8 +39,8 @@ docker exec itop-app chmod 444 /var/www/html/conf/production/config-itop.php
 
 ## Доступ
 
-- Приложение и портал абонентов: `https://helpdesk.local`
-- Почта (Mailpit): `http://127.0.0`
+- Приложение и портал абонентов: `https://itop.helpdesk.local`
+- Почта (Mailpit): `http://127.0.0.1:8025`
 
 ## Бэкап и восстановление
 
